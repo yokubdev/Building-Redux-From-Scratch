@@ -1,0 +1,36 @@
+{
+  "name": "building-redux-from-scratch",
+  "version": "0.0.1",
+  "description": "A minimal Redux-like state management library built from scratch.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Yokub Sobirjonov https://github.com/yokubdev",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "keywords": [
+    "redux",
+    "state",
+    "store",
+    "middleware",
+    "typescript",
+    "javascript"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "react": "^19.1.0"
+  }
+}
